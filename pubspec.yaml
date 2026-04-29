@@ -1,0 +1,24 @@
+name: khalilsmine
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+  url_launcher: ^6.2.0  # <--- Vérifie que cette ligne est bien là
+
+flutter:
+  uses-material-design: true
+
+  # Section des assets corrigée
+  assets:
+    - assets/mobile.txt
+    - assets/isims_logo.png
